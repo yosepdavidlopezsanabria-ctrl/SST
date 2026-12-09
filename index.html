@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXORA TECH S.A.S. — Sistema de Documentación y Gestión SST | ADSO SENA</title>
+  <meta name="description" content="Plataforma técnica interactiva de Seguridad y Salud en el Trabajo (SST) para NEXORA TECH S.A.S. — Actividad 7 (RAP 02 y RAP 03), ADSO SENA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Minimalist Fixed Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Navegación principal SST">
+      <div class="sidebar-brand">
+        <div class="brand-org">NEXORA TECH S.A.S.</div>
+        <div class="brand-sub">SG-SST · ACTIVIDAD 7 · RAP 02 / 03</div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Índice de módulos</div>
+        <ul class="nav-list" id="sidebarNavList">
+          <li class="nav-item">
+            <button type="button" class="nav-link is-active" data-route="empresa">
+              <span class="nav-num">01</span>
+              <span>Empresa y Diagnóstico SST</span>
+            </button>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" data-route="matriz">
+              <span class="nav-num">02</span>
+              <span>Matriz de Peligros GTC 45</span>
+            </button>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" data-route="pausas">
+              <span class="nav-num">03</span>
+              <span>Pausas Activas y Fatiga</span>
+            </button>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" data-route="galeria">
+              <span class="nav-num">04</span>
+              <span>20 Peligros Antes / Después</span>
+            </button>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" data-route="glosario">
+              <span class="nav-num">05</span>
+              <span>Glosario SST (30 términos)</span>
+            </button>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" data-route="legal">
+              <span class="nav-num">06</span>
+              <span>Marco Legal de SST</span>
+            </button>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" data-route="puesto">
+              <span class="nav-num">07</span>
+              <span>Puesto Ideal Desarrollador</span>
+            </button>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" data-route="qa">
+              <span class="nav-num">08</span>
+              <span>Lista de Chequeo QA</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-footer-line">
+          <span>Aprendiz</span>
+          <strong class="mono">Y. D. López S.</strong>
+        </div>
+        <div class="sidebar-footer-line">
+          <span>Instructora</span>
+          <span>Diana C. Perdomo</span>
+        </div>
+        <div class="sidebar-footer-line">
+          <span>Programa</span>
+          <span class="mono">ADSO · SENA</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Main Column -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú de navegación">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+              <line x1="2" y1="4" x2="14" y2="4" />
+              <line x1="2" y1="8" x2="14" y2="8" />
+              <line x1="2" y1="12" x2="14" y2="12" />
+            </svg>
+          </button>
+          <div class="topbar-crumb" id="topbarCrumb">
+            <span>NEXORA TECH</span> / <strong>01 · Empresa y Diagnóstico SST</strong>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button type="button" class="topbar-timer is-idle" id="topbarTimerBtn" title="Ir al temporizador de fatiga">
+            <span class="topbar-timer-dot" aria-hidden="true"></span>
+            <span id="topbarTimerText">20:00 · 20-20-20</span>
+          </button>
+          <span class="topbar-meta">28 TRABAJADORES · COL</span>
+        </div>
+      </header>
+
+      <main class="content-wrap" id="mainContent">
+        <section id="view-empresa" class="view-section is-active" aria-label="Empresa Base y Diagnóstico SST"></section>
+        <section id="view-matriz" class="view-section" aria-label="Matriz de Peligros GTC 45"></section>
+        <section id="view-pausas" class="view-section" aria-label="Pausas Activas y Temporizador de Fatiga"></section>
+        <section id="view-galeria" class="view-section" aria-label="Galería 20 Peligros Antes y Después"></section>
+        <section id="view-glosario" class="view-section" aria-label="Glosario SST"></section>
+        <section id="view-legal" class="view-section" aria-label="Marco Legal de SST"></section>
+        <section id="view-puesto" class="view-section" aria-label="Puesto de Trabajo Ideal para Desarrolladores"></section>
+        <section id="view-qa" class="view-section" aria-label="Lista de Chequeo QA"></section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Shared Slide-Over Drawer (Hazard Detail & New Hazard Registration) -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="appDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <div class="block-meta" id="drawerEyebrow"></div>
+        <h2 class="block-title" id="drawerTitle" style="margin-top: 4px;"></h2>
+      </div>
+      <button type="button" class="btn btn-ghost btn-icon" id="drawerCloseBtn" aria-label="Cerrar panel">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="3" y1="3" x2="13" y2="13" />
+          <line x1="13" y1="3" x2="3" y2="13" />
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer" id="drawerFooter"></div>
+  </aside>
+
+  <!-- Minimalist Notification Toasts -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Data Modules (Faithful integration of Activities 1, 2, 3 & 6) -->
+  <script defer src="js/data/activity1.js"></script>
+  <script defer src="js/data/activity2.js"></script>
+  <script defer src="js/data/activity3.js"></script>
+  <script defer src="js/data/hazards.js"></script>
+  <script defer src="js/data/gallery.js"></script>
+  <script defer src="js/data/ergonomics.js"></script>
+  <script defer src="js/data/pauses.js"></script>
+  <script defer src="js/data/qa-checklist.js"></script>
+
+  <!-- Core Infrastructure -->
+  <script defer src="js/store.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/timer.js"></script>
+
+  <!-- View Modules -->
+  <script defer src="js/modules/company.js"></script>
+  <script defer src="js/modules/matrix.js"></script>
+  <script defer src="js/modules/pauses.js"></script>
+  <script defer src="js/modules/gallery.js"></script>
+  <script defer src="js/modules/glossary.js"></script>
+  <script defer src="js/modules/legal.js"></script>
+  <script defer src="js/modules/workstation.js"></script>
+  <script defer src="js/modules/qa.js"></script>
+
+  <!-- Application Bootstrap -->
+  <script defer src="js/app.js"></script>
+</body>
+</html>
